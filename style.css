@@ -1,0 +1,69 @@
+* {
+    width: 100% !important;
+}
+
+#navbar {
+    background-color: #198754 !important;
+}
+
+a {
+    color: white !important;
+    font-weight: 600px !important;
+}
+
+.dropdown-menu a {
+    color: white !important;
+    font-weight: 600px !important;
+}
+
+.dropdown-menu a:hover {
+    color: rgb(0, 0, 0) !important;
+    font-weight: 600px !important;
+}
+
+.dropdown-menu {
+    background-color: #198754 !important;
+    width: 200px !important;
+}
+
+.container-fluid {
+    width: 100% !important;
+    padding: 0vw 5vw !important;
+}
+
+#navbarSupportedContent {
+    width: 100% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: end !important;
+    padding-left: 50% !important;
+}
+
+#hero img {
+    height: 400px !important;
+    width: 100% !important;
+    object-fit: cover !important;
+}
+
+#destaquesDaSemana {
+    text-align: center !important;
+    padding: 2vw;
+}
+
+#cards {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100vw !important;
+    gap: 20px !important;
+}
+
+.card {
+    height: 80vh !important;
+    width: 25vw !important;
+}
+
+.card-img-top {
+    height: 50vh !important;
+    width: 25vw !important;
+}
