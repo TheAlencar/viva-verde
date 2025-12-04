@@ -1,24 +1,29 @@
-* {
-    width: 100% !important;
+
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%; /* Garante que a largura seja 100% da viewport */
+    overflow-x: hidden; /* Previne barras de rolagem horizontais em caso de erros de layout */
+    cursor: default;
+    user-select: none;
 }
 
 #navbar {
     background-color: #198754 !important;
+    padding: 10px 30px 0px 20px;
+
 }
 
-a {
-    color: white !important;
-    font-weight: 600px !important;
-}
-
+a,
 .dropdown-menu a {
     color: white !important;
-    font-weight: 600px !important;
+    font-weight: 400 !important;
 }
 
+/* Estilos específicos do dropdown */
 .dropdown-menu a:hover {
     color: rgb(0, 0, 0) !important;
-    font-weight: 600px !important;
+    font-weight: 400 !important;
 }
 
 .dropdown-menu {
@@ -28,7 +33,15 @@ a {
 
 .container-fluid {
     width: 100% !important;
-    padding: 0vw 5vw !important;
+    padding: 0 0 10px 50px !important;
+    margin: 0 auto; /* Centraliza o container */
+}
+
+/* ❗ NOVO AJUSTE: O Bootstrap 5 usa a classe .row e suas colunas para espaçamento.
+   O padding lateral que você está vendo é o `g-0` (gutter) do Bootstrap.
+   Adicione esta regra para garantir que não haja margem extra nas colunas internas: */
+.row {
+    --bs-gutter-x: 0;
 }
 
 #navbarSupportedContent {
@@ -36,34 +49,389 @@ a {
     display: flex !important;
     align-items: center !important;
     justify-content: end !important;
-    padding-left: 50% !important;
+    font-size: 15px;
+    margin-left: auto;
+}
+
+#hero {
+    position: relative !important;
+    overflow: hidden;
 }
 
 #hero img {
-    height: 400px !important;
+    height: 300px !important;
     width: 100% !important;
     object-fit: cover !important;
 }
 
 #destaquesDaSemana {
     text-align: center !important;
-    padding: 2vw;
+    padding: 50px 0 0;
 }
 
 #cards {
     display: flex !important;
     align-items: center !important;
     justify-content: center !important;
-    width: 100vw !important;
+    width: 100% !important;
     gap: 20px !important;
+    padding: 10px;
 }
 
 .card {
-    height: 80vh !important;
-    width: 25vw !important;
+    height: 360px !important;
+    width: 400px !important;
 }
 
 .card-img-top {
-    height: 50vh !important;
-    width: 25vw !important;
+    height: 200px !important;
+    width: 100% !important;
+    object-fit: contain !important;
+}
+
+.card-body {
+    padding: 0.9rem !important;
+}
+
+.card .btn {
+    background-color: #198754 !important;
+    border-color: #198754 !important;
+    color: white !important;
+    border-radius: 0.75rem;
+    font-size: 1.2rem !important;
+}
+
+.card-title,
+.card-text,
+.card-body {
+    text-align: left !important;
+}
+
+.card-title {
+    font-size: 1.9rem !important;
+    font-weight: 600 !important;
+    margin-bottom: 0.25rem !important;
+    text-align: left !important;
+}
+
+.card-text {
+    font-size: 1.4rem !important;
+    font-weight: 400 !important;
+    color: #000000 !important;
+    margin-bottom: 1rem !important;
+    text-align: left !important;
+}
+
+#categorias {
+    text-align: center !important;
+    padding: 30px 10px 20px 20px!important;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    background-color: #f5f5f5 !important;
+}
+
+#categorias-lista {
+    display: flex !important;
+    /* Permite colocar os itens lado a lado */
+    justify-content: center !important;
+    /* Centraliza a lista na página */
+    align-items: flex-start !important;
+    gap: 110px !important;
+    /* Espaço entre os círculos */
+    padding: 20px 0 !important;
+    text-align: center !important;
+}
+
+/* 2. Estilo de Cada Item (Contêiner) */
+.categoria-item {
+    width: 150px !important;
+    /* Largura fixa para manter o círculo uniforme */
+    text-align: center !important;
+}
+
+/* 3. Estilo da Imagem (Onde o Círculo é Criado) */
+.categoria-img {
+    width: 150px !important;
+    /* Deve ser igual à largura do item */
+    height: 150px !important;
+    /* Deve ser igual à largura para ser um círculo perfeito */
+    border-radius: 50% !important;
+    /* Transforma a imagem em um círculo */
+    object-fit: cover !important;
+    /* Garante que a imagem preencha o círculo sem distorcer */
+    margin-bottom: 10px !important;
+    border: 1px solid #fcfcfc !important;
+    /* Opcional: Borda leve */
+}
+
+/* 4. Estilo do Nome da Categoria */
+.categoria-nome {
+    font-size: 1rem !important;
+    font-weight: 500 !important;
+    color: #333 !important;
+    line-height: 1.2 !important;
+}
+
+#inspirações {
+    text-align: center !important;
+    padding: 15px !important;
+    cursor: default !important;
+    overflow: hidden !important;
+}
+
+.carousel-inner {
+    max-height: 6% !important;
+    /* Limita a altura máxima do carrossel */
+    height: 100% !important;
+    cursor: default !important;
+}
+
+.carousel-inner img {
+    width: 100% !important;
+    height: 500px !important;
+    /* Define a altura das imagens */
+    object-fit: cover !important;
+    /* Garante que a imagem preencha o espaço sem distorcer (cortando as bordas se necessário) */
+    cursor: default !important;
+    align-items: center;
+    padding: 10px 300px 0 300px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    width: 30px !important;
+    /* Aumenta a largura do ícone */
+    height: 70px !important;
+    /* Aumenta a altura do ícone */
+    background-size: 100% 100% !important;
+    /* Garante que o ícone se ajuste ao novo tamanho */
+}
+
+/* Move a seta "Anterior" para a direita, para dentro da área de padding */
+.carousel-control-prev {
+    left: 200px !important; /* Exemplo: Ajuste este valor. 200px move a seta 200px para dentro da borda esquerda. */
+}
+
+.carousel-control-next {
+    right: 200px !important; /* Ajuste este valor. 200px move a seta 200px para dentro da borda direita. */
+}
+
+#inspirações .carousel-items {
+    position: relative !important;
+    display: block !important;
+}
+
+/* O banner semitransparente sobre a imagem */
+.banner-overlay {
+    position: absolute;
+    /* Centraliza a caixa de texto */
+    top: 80%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    /* Aparência */
+    background-color: rgba(255, 255, 255, 0.75);
+    /* Fundo branco com transparência */
+    padding: 20px 40px;
+    border-radius: 12px;
+    text-align: center;
+    width: 90%;
+    /* Largura da caixa de texto */
+    height: auto;
+    max-width: 700px;
+}
+
+/* Título dentro do banner */
+.banner-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #408f6a;
+    /* Cor verde do seu tema */
+    margin-bottom: 0.25rem;
+}
+
+/* Subtítulo dentro do banner */
+.banner-subtitle {
+    font-size: 1.3rem;
+    color: #000000;
+    margin: 0;
+}
+
+#porquecomprar {
+    text-align: center !important;
+    padding: 30px 0px !important;
+    /* Adiciona padding em toda a seção */
+}
+
+/* Container que ALINHA os itens lado a lado */
+#porquecomprar-content {
+    display: flex;
+    justify-content: space-around;
+    /* Distribui os itens uniformemente */
+    align-items: flex-start;
+    margin: 30px auto 0 auto;
+    padding: 0 40px;
+    max-width: 1200px;
+}
+
+.porquecomprar-item {
+    flex-basis: 30%;
+    /* Dá espaço para cada item */
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    background-color: white;
+}
+
+.porquecomprar-item h4 {
+    font-size: 1.5rem;
+    color: #000000;
+    margin-bottom: 10px;
+}
+
+.porquecomprar-item p {
+    font-size: 1rem;
+    color: #000000;
+    margin: 0;
+}
+
+#footer {
+    background-color: #212529;
+    padding-top: 15px;
+    color: white;
+}
+
+/* ❗ ESTILO OPCIONAL: Linha divisória */
+.footer-divider {
+    border: none;
+    height: 1px;
+    /* Cor da linha divisória */
+    background-color: #6c757d; 
+    margin: 8px 0;
+}
+
+.footer-content {
+    display: flex; /* Ativa o Flexbox para alinhar os filhos lateralmente */
+    color: white;
+    font-size: 1.0rem;
+    padding: 15px 20px 5px 20px;
+    justify-content: space-between; /* Distribui o espaço entre os itens */
+    /* OU use justify-content: space-around; */
+    gap: 20px; /* Espaço entre as colunas */
+    flex-direction: row; /* Garante o alinhamento lateral (padrão, mas explícito) */
+    align-items: flex-start; /* Alinha os itens no topo do container */
+    max-width: 1200px; 
+    margin: 0 auto;
+}
+
+.footer-section {
+    text-align: left; /* Garante que o texto dentro de cada coluna esteja à esquerda */
+    /* O flex-basis: auto está OK, mas você pode definir uma largura se quiser mais controle */
+    /* Exemplo: flex-basis: 25%; para 4 colunas */
+    flex-basis: 200px;
+    margin-bottom: 25px;
+}
+
+.footer-section ul {
+    list-style: none !important; /* Remove os marcadores (pontos) */
+    padding-left: 0 !important; /* Remove o recuo padrão do <ul> */
+    margin-top: 5px; /* Adiciona um pequeno espaçamento do título */
+    margin-bottom: 0;
+}
+
+/* Garante que os itens da lista estejam alinhados corretamente */
+.footer-section ul li {
+    margin-bottom: 5px; /* Espaço entre os links */
+}
+
+/* Garante que os links mantenham a cor e percam o sublinhado */
+.footer-section a {
+    color: white !important;
+    text-decoration: none !important; /* Remove sublinhado */
+    font-weight: 400 !important;
+    /* Alinha o texto do link à esquerda do item */
+    display: inline-block; 
+}
+
+.footer-section a:hover {
+    color: #408f6a !important; /* Cor de hover para destacar */
+}
+
+/* Estilo para títulos das seções */
+.footer-section h4 {
+    font-size: 1.2rem; /* Tamanho do título para destaque */
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.footer-section.sobre {    
+    /* Use a largura padrão definida no .footer-section */
+    flex-basis: 200px;
+    margin-bottom: 0; /* Remove a margem extra, se desejar */
+}
+
+.footer-section.sobre p {
+    margin-top: 5px; /* Pequeno ajuste de espaço do título */
+    line-height: 1.4;
+}
+
+/* Estilo para garantir que o container do copyright ocupe a linha inteira */
+.copyright-container {
+    max-width: 1200px; 
+    margin: 0 auto;
+    /* ❗ CORREÇÃO 1: Garante que o container ocupe 100% da largura do .footer-content */
+    flex-basis: 100%; 
+    /* ❗ CORREÇÃO 2: Centraliza o texto */
+    text-align: center;
+    /* Adiciona padding no topo para espaço após a linha divisória (se você a adicionar) */
+   padding: 5px 0 10px 0;
+}
+
+.copyright-container .footer-divider {
+    /* Adiciona padding lateral interno para dar respiro */
+    padding: 0 40px; 
+}
+
+.footer-section.pagamento .payment-icons {
+    display: flex;
+    gap: 8px; /* Espaço entre os ícones */
+    margin-top: 10px; /* Adiciona espaço para alinhar com o texto/links das outras colunas */
+}
+
+/* Se quiser deixar os ícones de pagamento em tamanho uniforme (exemplo) */
+.footer-section.pagamento img {
+    height: 30px; 
+    width: auto;
+    object-fit: contain;
+}
+
+/* Container que alinha os ícones */
+.payment-icons {
+    display: flex;
+    gap: 8px; /* Espaço entre os ícones */
+    margin-top: 10px; /* Espaçamento abaixo do título */
+    flex-wrap: wrap; 
+}
+
+/* Estilo para as imagens dos ícones de pagamento */
+.payment-icons img {
+    /* Define uma ALTURA e LARGURA FIXAS para padronizar todos os ícones */
+    height: 30px; /* Altura de 30px é um bom tamanho */
+    width: 45px; /* Largura de 45px, comum para ícones de cartão (proporção 3:2) */
+    
+    /* Garante que a imagem preencha a caixa (útil para ícones com proporções diferentes) */
+    object-fit: contain; 
+    
+    /* Remove a borda branca que estava visível nas imagens de placeholder, caso tenha permanecido */
+    border: none !important; 
+    
+    /* Adiciona uma transição sutil ao passar o mouse */
+    transition: transform 0.2s ease-in-out; 
+
+    border-radius: 5px;
+}
+
+/* Efeito sutil ao passar o mouse (Hover) */
+.payment-icons img:hover {
+    transform: scale(1.05); /* Aumenta um pouco ao passar o mouse */
 }
