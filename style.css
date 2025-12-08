@@ -174,7 +174,7 @@ a,
 
 #inspirações {
     text-align: center !important;
-    padding: 15px !important;
+    padding:15px 300px !important;
     cursor: default !important;
     overflow: hidden !important;
 }
@@ -194,7 +194,6 @@ a,
     /* Garante que a imagem preencha o espaço sem distorcer (cortando as bordas se necessário) */
     cursor: default !important;
     align-items: center;
-    padding: 10px 300px 0 300px;
 }
 
 .carousel-control-prev-icon,
@@ -209,11 +208,11 @@ a,
 
 /* Move a seta "Anterior" para a direita, para dentro da área de padding */
 .carousel-control-prev {
-    left: 200px !important; /* Exemplo: Ajuste este valor. 200px move a seta 200px para dentro da borda esquerda. */
+    left: 0px !important; /* Exemplo: Ajuste este valor. 200px move a seta 200px para dentro da borda esquerda. */
 }
 
 .carousel-control-next {
-    right: 200px !important; /* Ajuste este valor. 200px move a seta 200px para dentro da borda direita. */
+    right: 0px !important; /* Ajuste este valor. 200px move a seta 200px para dentro da borda direita. */
 }
 
 #inspirações .carousel-items {
